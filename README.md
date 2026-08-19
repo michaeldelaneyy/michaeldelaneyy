@@ -18,7 +18,7 @@ University's Graduate School of Technology.
 
 | | |
 |---|---|
-| [**guideline-linter**](https://github.com/USERNAME/dataops-guideline-linter) | Finds the places an annotation guideline hands a decision back to the annotator instead of making it. Measures ambiguity density and scores nine structural elements. |
+| [**guideline-linter**](https://github.com/michaeldelaneyy/dataops-guideline-linter) | Finds the places an annotation guideline hands a decision back to the annotator instead of making it. Measures ambiguity density and scores nine structural elements. |
 
 *More as it ships — the roadmap is an agreement study, an LLM-judge calibration
 experiment, and a benchmark label-error audit.*
@@ -36,4 +36,4 @@ The difference is measurable, and measuring it is most of what I do.
 
 ---
 
-<sub>📍 New York · Reach me on [LinkedIn](https://linkedin.com/in/USERNAME)</sub>
+<sub>📍 New York · Reach me on [LinkedIn](https://linkedin.com/in/CHECK-THIS-HANDLE)</sub>
